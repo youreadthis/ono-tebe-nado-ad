@@ -27,8 +27,10 @@ blockquote {
 
 a {
   color: inherit;
+  text-underline-offset: 0.18em;
 }
 
 img {
+  display: block;
   width: 100%;
 }
