@@ -27,7 +27,7 @@
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 92px 50px 96px;
+  padding: 92px 50px 95px;
   font-size: 18px;
 }
 
@@ -192,7 +192,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   column-gap: 25px;
-  margin-top: 120px;
+  margin-top: 154px;
 }
 
 .about__logo {
